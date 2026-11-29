@@ -140,7 +140,7 @@ A scientific calculator developed with web technologies. The project focuses on 
 
 To-Do List
 
-Status: Completed
+Status: In Progress
 
 A task-management application built to practise frontend development and browser-based data persistence.
 
